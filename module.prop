@@ -1,0 +1,6 @@
+id=no-direct-share
+name=No Direct Share
+version=v1.0
+versionCode=1
+author=AndroPlus
+description=Hide people suggestions (Direct Share) from the share sheet / 共有シートの宛先候補を非表示にします

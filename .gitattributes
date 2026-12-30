@@ -1,0 +1,5 @@
+* text eol=lf
+# git archive で作る配布zipに含めない
+.gitattributes export-ignore
+README.md export-ignore
+LICENSE export-ignore
